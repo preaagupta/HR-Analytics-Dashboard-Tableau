@@ -45,7 +45,7 @@ The goal is to demonstrate how data visualization can support HR teams in making
 
 ## 💡 Learnings
 - Leveraging Tableau for HR analytics enables organizations to identify workforce risks early.  
-- Visual insights help HR managers in **strategic workforce planning** and employee retention**.
+- Visual insights help HR managers in **strategic workforce planning** and employee retention.
 
 
 
